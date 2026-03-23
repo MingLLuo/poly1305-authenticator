@@ -1,0 +1,12 @@
+[package]
+name = "poly1305"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "poly1305_check"
+path = "src/poly1305_check.rs"
+
+[[bin]]
+name = "poly1305_gen"
+path = "src/poly1305_gen.rs"
